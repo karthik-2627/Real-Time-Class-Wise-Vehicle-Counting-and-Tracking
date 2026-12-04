@@ -1,1 +1,5 @@
-c:\Users\karth\Downloads\18437773-uhd_3840_2160_50fps.mp4
+**Input Video – Traffic Footage**
+
+The original traffic video has been added to the `uploads` folder. This video will be used as the input for vehicle detection, tracking and class-wise counting using YOLOv8 and ByteTrack.
+
+**Video Link:** [https://drive.google.com/file/d/1D4ETYh8lKcljy5g2oo55DSVSgw5KbM0B/view?usp=drivesdk]
